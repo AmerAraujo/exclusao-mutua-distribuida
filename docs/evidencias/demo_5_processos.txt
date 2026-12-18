@@ -1,0 +1,179 @@
+Subindo 5 processos, 10 acessos cada (COM Ricart–Agrawala)
+
+00:36:18 [P3] ouvindo em 127.0.0.1:5003
+00:36:18 [P4] ouvindo em 127.0.0.1:5004
+00:36:18 [P2] ouvindo em 127.0.0.1:5002
+00:36:18 [P1] ouvindo em 127.0.0.1:5001
+00:36:18 [P5] ouvindo em 127.0.0.1:5005
+00:36:20 [P3] pedindo acesso #1
+00:36:20 [P3] >>> ENTROU na seção crítica (acesso #1, Lamport 1)
+00:36:20 [P4] pedindo acesso #1
+00:36:20 [P2] pedindo acesso #1
+00:36:20 [P5] pedindo acesso #1
+00:36:20 [P3] <<< SAIU da seção crítica (contador 0 -> 1)
+00:36:20 [P4] >>> ENTROU na seção crítica (acesso #1, Lamport 4)
+00:36:20 [P1] pedindo acesso #1
+00:36:20 [P4] <<< SAIU da seção crítica (contador 1 -> 2)
+00:36:20 [P2] >>> ENTROU na seção crítica (acesso #1, Lamport 7)
+00:36:20 [P4] pedindo acesso #2
+00:36:20 [P3] pedindo acesso #2
+00:36:21 [P2] <<< SAIU da seção crítica (contador 2 -> 3)
+00:36:21 [P5] >>> ENTROU na seção crítica (acesso #1, Lamport 10)
+00:36:21 [P5] <<< SAIU da seção crítica (contador 3 -> 4)
+00:36:21 [P1] >>> ENTROU na seção crítica (acesso #1, Lamport 13)
+00:36:21 [P2] pedindo acesso #2
+00:36:21 [P1] <<< SAIU da seção crítica (contador 4 -> 5)
+00:36:21 [P4] >>> ENTROU na seção crítica (acesso #2, Lamport 20)
+00:36:21 [P5] pedindo acesso #2
+00:36:21 [P4] <<< SAIU da seção crítica (contador 5 -> 6)
+00:36:21 [P3] >>> ENTROU na seção crítica (acesso #2, Lamport 23)
+00:36:21 [P1] pedindo acesso #2
+00:36:21 [P4] pedindo acesso #3
+00:36:21 [P3] <<< SAIU da seção crítica (contador 6 -> 7)
+00:36:21 [P2] >>> ENTROU na seção crítica (acesso #2, Lamport 30)
+00:36:21 [P3] pedindo acesso #3
+00:36:22 [P2] <<< SAIU da seção crítica (contador 7 -> 8)
+00:36:22 [P5] >>> ENTROU na seção crítica (acesso #2, Lamport 34)
+00:36:22 [P2] pedindo acesso #3
+00:36:22 [P5] <<< SAIU da seção crítica (contador 8 -> 9)
+00:36:22 [P1] >>> ENTROU na seção crítica (acesso #2, Lamport 38)
+00:36:22 [P1] <<< SAIU da seção crítica (contador 9 -> 10)
+00:36:22 [P4] >>> ENTROU na seção crítica (acesso #3, Lamport 42)
+00:36:22 [P5] pedindo acesso #3
+00:36:22 [P1] pedindo acesso #3
+00:36:22 [P4] <<< SAIU da seção crítica (contador 10 -> 11)
+00:36:22 [P3] >>> ENTROU na seção crítica (acesso #3, Lamport 49)
+00:36:22 [P3] <<< SAIU da seção crítica (contador 11 -> 12)
+00:36:22 [P2] >>> ENTROU na seção crítica (acesso #3, Lamport 56)
+00:36:22 [P4] pedindo acesso #4
+00:36:22 [P3] pedindo acesso #4
+00:36:23 [P2] <<< SAIU da seção crítica (contador 12 -> 13)
+00:36:23 [P5] >>> ENTROU na seção crítica (acesso #3, Lamport 63)
+00:36:23 [P5] <<< SAIU da seção crítica (contador 13 -> 14)
+00:36:23 [P1] >>> ENTROU na seção crítica (acesso #3, Lamport 67)
+00:36:23 [P2] pedindo acesso #4
+00:36:23 [P5] pedindo acesso #4
+00:36:23 [P1] <<< SAIU da seção crítica (contador 14 -> 15)
+00:36:23 [P4] >>> ENTROU na seção crítica (acesso #4, Lamport 74)
+00:36:23 [P1] pedindo acesso #4
+00:36:23 [P4] <<< SAIU da seção crítica (contador 15 -> 16)
+00:36:23 [P3] >>> ENTROU na seção crítica (acesso #4, Lamport 78)
+00:36:23 [P3] <<< SAIU da seção crítica (contador 16 -> 17)
+00:36:23 [P2] >>> ENTROU na seção crítica (acesso #4, Lamport 85)
+00:36:23 [P4] pedindo acesso #5
+00:36:23 [P3] pedindo acesso #5
+00:36:24 [P2] <<< SAIU da seção crítica (contador 17 -> 18)
+00:36:24 [P5] >>> ENTROU na seção crítica (acesso #4, Lamport 89)
+00:36:24 [P2] pedindo acesso #5
+00:36:24 [P5] <<< SAIU da seção crítica (contador 18 -> 19)
+00:36:24 [P1] >>> ENTROU na seção crítica (acesso #4, Lamport 96)
+00:36:24 [P5] pedindo acesso #5
+00:36:24 [P1] <<< SAIU da seção crítica (contador 19 -> 20)
+00:36:24 [P4] >>> ENTROU na seção crítica (acesso #5, Lamport 103)
+00:36:24 [P4] <<< SAIU da seção crítica (contador 20 -> 21)
+00:36:24 [P3] >>> ENTROU na seção crítica (acesso #5, Lamport 107)
+00:36:24 [P1] pedindo acesso #5
+00:36:24 [P4] pedindo acesso #6
+00:36:24 [P3] <<< SAIU da seção crítica (contador 21 -> 22)
+00:36:24 [P2] >>> ENTROU na seção crítica (acesso #5, Lamport 114)
+00:36:25 [P3] pedindo acesso #6
+00:36:25 [P2] <<< SAIU da seção crítica (contador 22 -> 23)
+00:36:25 [P5] >>> ENTROU na seção crítica (acesso #5, Lamport 121)
+00:36:25 [P5] <<< SAIU da seção crítica (contador 23 -> 24)
+00:36:25 [P1] >>> ENTROU na seção crítica (acesso #5, Lamport 128)
+00:36:25 [P2] pedindo acesso #6
+00:36:25 [P1] <<< SAIU da seção crítica (contador 24 -> 25)
+00:36:25 [P4] >>> ENTROU na seção crítica (acesso #6, Lamport 132)
+00:36:25 [P5] pedindo acesso #6
+00:36:25 [P1] pedindo acesso #6
+00:36:25 [P4] <<< SAIU da seção crítica (contador 25 -> 26)
+00:36:25 [P3] >>> ENTROU na seção crítica (acesso #6, Lamport 138)
+00:36:25 [P4] pedindo acesso #7
+00:36:25 [P3] <<< SAIU da seção crítica (contador 26 -> 27)
+00:36:25 [P2] >>> ENTROU na seção crítica (acesso #6, Lamport 145)
+00:36:26 [P3] pedindo acesso #7
+00:36:26 [P2] <<< SAIU da seção crítica (contador 27 -> 28)
+00:36:26 [P5] >>> ENTROU na seção crítica (acesso #6, Lamport 149)
+00:36:26 [P2] pedindo acesso #7
+00:36:26 [P5] <<< SAIU da seção crítica (contador 28 -> 29)
+00:36:26 [P1] >>> ENTROU na seção crítica (acesso #6, Lamport 153)
+00:36:26 [P5] pedindo acesso #7
+00:36:26 [P1] <<< SAIU da seção crítica (contador 29 -> 30)
+00:36:26 [P4] >>> ENTROU na seção crítica (acesso #7, Lamport 160)
+00:36:26 [P1] pedindo acesso #7
+00:36:26 [P4] <<< SAIU da seção crítica (contador 30 -> 31)
+00:36:26 [P3] >>> ENTROU na seção crítica (acesso #7, Lamport 167)
+00:36:26 [P4] pedindo acesso #8
+00:36:26 [P3] <<< SAIU da seção crítica (contador 31 -> 32)
+00:36:26 [P2] >>> ENTROU na seção crítica (acesso #7, Lamport 174)
+00:36:27 [P3] pedindo acesso #8
+00:36:27 [P2] <<< SAIU da seção crítica (contador 32 -> 33)
+00:36:27 [P5] >>> ENTROU na seção crítica (acesso #7, Lamport 181)
+00:36:27 [P5] <<< SAIU da seção crítica (contador 33 -> 34)
+00:36:27 [P1] >>> ENTROU na seção crítica (acesso #7, Lamport 188)
+00:36:27 [P2] pedindo acesso #8
+00:36:27 [P5] pedindo acesso #8
+00:36:27 [P1] <<< SAIU da seção crítica (contador 34 -> 35)
+00:36:27 [P4] >>> ENTROU na seção crítica (acesso #8, Lamport 195)
+00:36:27 [P4] <<< SAIU da seção crítica (contador 35 -> 36)
+00:36:27 [P3] >>> ENTROU na seção crítica (acesso #8, Lamport 202)
+00:36:27 [P1] pedindo acesso #8
+00:36:27 [P4] pedindo acesso #9
+00:36:27 [P3] <<< SAIU da seção crítica (contador 36 -> 37)
+00:36:27 [P2] >>> ENTROU na seção crítica (acesso #8, Lamport 209)
+00:36:28 [P2] <<< SAIU da seção crítica (contador 37 -> 38)
+00:36:28 [P5] >>> ENTROU na seção crítica (acesso #8, Lamport 213)
+00:36:28 [P3] pedindo acesso #9
+00:36:28 [P2] pedindo acesso #9
+00:36:28 [P5] <<< SAIU da seção crítica (contador 38 -> 39)
+00:36:28 [P1] >>> ENTROU na seção crítica (acesso #8, Lamport 220)
+00:36:28 [P1] <<< SAIU da seção crítica (contador 39 -> 40)
+00:36:28 [P4] >>> ENTROU na seção crítica (acesso #9, Lamport 224)
+00:36:28 [P5] pedindo acesso #9
+00:36:28 [P1] pedindo acesso #9
+00:36:28 [P4] <<< SAIU da seção crítica (contador 40 -> 41)
+00:36:28 [P3] >>> ENTROU na seção crítica (acesso #9, Lamport 231)
+00:36:28 [P4] pedindo acesso #10
+00:36:28 [P3] <<< SAIU da seção crítica (contador 41 -> 42)
+00:36:28 [P2] >>> ENTROU na seção crítica (acesso #9, Lamport 235)
+00:36:29 [P2] <<< SAIU da seção crítica (contador 42 -> 43)
+00:36:29 [P5] >>> ENTROU na seção crítica (acesso #9, Lamport 242)
+00:36:29 [P2] pedindo acesso #10
+00:36:29 [P3] pedindo acesso #10
+00:36:29 [P5] <<< SAIU da seção crítica (contador 43 -> 44)
+00:36:29 [P1] >>> ENTROU na seção crítica (acesso #9, Lamport 246)
+00:36:29 [P5] pedindo acesso #10
+00:36:29 [P1] <<< SAIU da seção crítica (contador 44 -> 45)
+00:36:29 [P4] >>> ENTROU na seção crítica (acesso #10, Lamport 253)
+00:36:29 [P1] pedindo acesso #10
+00:36:29 [P4] <<< SAIU da seção crítica (contador 45 -> 46)
+00:36:29 [P4] terminei meus acessos; aguardando os outros terminarem
+00:36:29 [P2] >>> ENTROU na seção crítica (acesso #10, Lamport 262)
+00:36:29 [P2] <<< SAIU da seção crítica (contador 46 -> 47)
+00:36:29 [P2] terminei meus acessos; aguardando os outros terminarem
+00:36:29 [P3] >>> ENTROU na seção crítica (acesso #10, Lamport 265)
+00:36:30 [P3] <<< SAIU da seção crítica (contador 47 -> 48)
+00:36:30 [P3] terminei meus acessos; aguardando os outros terminarem
+00:36:30 [P5] >>> ENTROU na seção crítica (acesso #10, Lamport 272)
+00:36:30 [P5] <<< SAIU da seção crítica (contador 48 -> 49)
+00:36:30 [P5] terminei meus acessos; aguardando os outros terminarem
+00:36:30 [P1] >>> ENTROU na seção crítica (acesso #10, Lamport 279)
+00:36:30 [P1] <<< SAIU da seção crítica (contador 49 -> 50)
+00:36:30 [P1] terminei meus acessos; aguardando os outros terminarem
+00:36:30 [P1] encerrado
+00:36:30 [P3] encerrado
+00:36:30 [P2] encerrado
+00:36:30 [P4] encerrado
+00:36:30 [P5] encerrado
+
+Todos os processos terminaram em 12.0 s (0 com erro)
+
+============================================================
+VERIFICAÇÃO DO LOG DE ACESSOS
+============================================================
+Acessos registrados ......: 50
+Contador final ...........: 50 (esperado 50)
+Ordem de acesso ..........: P3 P4 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P3 P2 P5 P1 P4 P2 P3 P5 P1
+Entradas em ordem (Lamport, id): sim
+
+OK: exclusão mútua respeitada (nenhuma sobreposição, nenhum incremento perdido)

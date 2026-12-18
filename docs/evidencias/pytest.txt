@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0 -- /usr/local/bin/python
+cachedir: .pytest_cache
+rootdir: .
+plugins: anyio-4.15.1
+collecting ... collected 27 items
+
+tests/test_integracao.py::test_tres_processos_com_ricart_agrawala PASSED [  3%]
+tests/test_integracao.py::test_cinco_processos[5] PASSED                 [  7%]
+tests/test_integracao.py::test_sem_exclusao_o_verificador_acusa_erro PASSED [ 11%]
+tests/test_prioridade.py::test_menor_timestamp_ganha_mesmo_com_id_maior PASSED [ 14%]
+tests/test_prioridade.py::test_empate_decide_pelo_menor_id PASSED        [ 18%]
+tests/test_prioridade.py::test_pedido_nao_tem_prioridade_sobre_ele_mesmo PASSED [ 22%]
+tests/test_relogio_lamport.py::test_comeca_em_zero PASSED                [ 25%]
+tests/test_relogio_lamport.py::test_tick_soma_um PASSED                  [ 29%]
+tests/test_relogio_lamport.py::test_atualizar_pega_o_maior_mais_um PASSED [ 33%]
+tests/test_relogio_lamport.py::test_atualizar_com_valor_menor_ainda_soma_um PASSED [ 37%]
+tests/test_relogio_lamport.py::test_tick_e_seguro_com_varias_threads PASSED [ 40%]
+tests/test_ricart_agrawala.py::test_responde_na_hora_quando_liberado PASSED [ 44%]
+tests/test_ricart_agrawala.py::test_adia_resposta_quando_esta_dentro PASSED [ 48%]
+tests/test_ricart_agrawala.py::test_ao_liberar_responde_a_fila_adiada PASSED [ 51%]
+tests/test_ricart_agrawala.py::test_pedir_manda_request_para_todos_e_espera_todos PASSED [ 55%]
+tests/test_ricart_agrawala.py::test_querendo_adia_pedido_com_menos_prioridade PASSED [ 59%]
+tests/test_ricart_agrawala.py::test_querendo_responde_pedido_com_mais_prioridade PASSED [ 62%]
+tests/test_ricart_agrawala.py::test_empate_de_timestamp_menor_id_ganha PASSED [ 66%]
+tests/test_ricart_agrawala.py::test_recebimento_atualiza_relogio_de_lamport PASSED [ 70%]
+tests/test_ricart_agrawala.py::test_liberar_sem_estar_dentro_da_erro PASSED [ 74%]
+tests/test_ricart_agrawala.py::test_timeout_quando_alguem_nao_responde PASSED [ 77%]
+tests/test_ricart_agrawala.py::test_concorrencia_nunca_dois_dentro[2] PASSED [ 81%]
+tests/test_ricart_agrawala.py::test_concorrencia_nunca_dois_dentro[3] PASSED [ 85%]
+tests/test_ricart_agrawala.py::test_concorrencia_nunca_dois_dentro[5] PASSED [ 88%]
+tests/test_verificar_log.py::test_log_correto_passa PASSED               [ 92%]
+tests/test_verificar_log.py::test_detecta_dois_dentro_ao_mesmo_tempo PASSED [ 96%]
+tests/test_verificar_log.py::test_detecta_contador_errado PASSED         [100%]
+
+============================== 27 passed in 8.52s ==============================

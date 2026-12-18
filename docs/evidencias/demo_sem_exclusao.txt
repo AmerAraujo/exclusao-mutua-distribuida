@@ -1,0 +1,68 @@
+Subindo 3 processos, 5 acessos cada (SEM exclusão mútua)
+
+00:36:30 [P2] MODO SEM EXCLUSÃO MÚTUA (sem algoritmo, só para comparação)
+00:36:30 [P3] MODO SEM EXCLUSÃO MÚTUA (sem algoritmo, só para comparação)
+00:36:30 [P1] MODO SEM EXCLUSÃO MÚTUA (sem algoritmo, só para comparação)
+00:36:32 [P2] >>> ENTROU na seção crítica (acesso #1, Lamport 1)
+00:36:32 [P3] >>> ENTROU na seção crítica (acesso #1, Lamport 1)
+00:36:32 [P1] >>> ENTROU na seção crítica (acesso #1, Lamport 1)
+00:36:32 [P2] <<< SAIU da seção crítica (contador 0 -> 1)
+00:36:32 [P2] >>> ENTROU na seção crítica (acesso #2, Lamport 3)
+00:36:32 [P3] <<< SAIU da seção crítica (contador 0 -> 1)
+00:36:32 [P1] <<< SAIU da seção crítica (contador 0 -> 1)
+00:36:33 [P3] >>> ENTROU na seção crítica (acesso #2, Lamport 3)
+00:36:33 [P2] <<< SAIU da seção crítica (contador 1 -> 2)
+00:36:33 [P2] >>> ENTROU na seção crítica (acesso #3, Lamport 5)
+00:36:33 [P1] >>> ENTROU na seção crítica (acesso #2, Lamport 3)
+00:36:33 [P3] <<< SAIU da seção crítica (contador 1 -> 2)
+00:36:33 [P2] <<< SAIU da seção crítica (contador 2 -> 3)
+00:36:33 [P3] >>> ENTROU na seção crítica (acesso #3, Lamport 5)
+00:36:33 [P1] <<< SAIU da seção crítica (contador 2 -> 3)
+00:36:33 [P1] >>> ENTROU na seção crítica (acesso #3, Lamport 5)
+00:36:33 [P2] >>> ENTROU na seção crítica (acesso #4, Lamport 7)
+00:36:33 [P3] <<< SAIU da seção crítica (contador 3 -> 4)
+00:36:33 [P1] <<< SAIU da seção crítica (contador 3 -> 4)
+00:36:33 [P2] <<< SAIU da seção crítica (contador 3 -> 4)
+00:36:33 [P2] >>> ENTROU na seção crítica (acesso #5, Lamport 9)
+00:36:33 [P1] >>> ENTROU na seção crítica (acesso #4, Lamport 7)
+00:36:33 [P3] >>> ENTROU na seção crítica (acesso #4, Lamport 7)
+00:36:33 [P2] <<< SAIU da seção crítica (contador 4 -> 5)
+00:36:33 [P2] encerrado
+00:36:34 [P1] <<< SAIU da seção crítica (contador 4 -> 5)
+00:36:34 [P3] <<< SAIU da seção crítica (contador 4 -> 5)
+00:36:34 [P1] >>> ENTROU na seção crítica (acesso #5, Lamport 9)
+00:36:34 [P3] >>> ENTROU na seção crítica (acesso #5, Lamport 9)
+00:36:34 [P1] <<< SAIU da seção crítica (contador 5 -> 6)
+00:36:34 [P1] encerrado
+00:36:34 [P3] <<< SAIU da seção crítica (contador 5 -> 6)
+00:36:34 [P3] encerrado
+
+Todos os processos terminaram em 3.5 s (0 com erro)
+
+============================================================
+VERIFICAÇÃO DO LOG DE ACESSOS
+============================================================
+Acessos registrados ......: 15
+Contador final ...........: 6 (esperado 15)
+Ordem de acesso ..........: P2 P3 P1 P2 P3 P2 P1 P3 P1 P2 P2 P1 P3 P1 P3
+Entradas em ordem (Lamport, id): não
+
+FALHA: 26 problema(s) encontrado(s):
+  - linha 3: P3 entrou enquanto P2 ainda estava dentro
+  - linha 4: P1 entrou enquanto P3 ainda estava dentro
+  - linha 6: P2 entrou enquanto P1 ainda estava dentro
+  - linha 9: P3 entrou enquanto P2 ainda estava dentro
+  - linha 11: P2 entrou enquanto P3 ainda estava dentro
+  - linha 12: P1 entrou enquanto P2 ainda estava dentro
+  - linha 15: P3 entrou enquanto P1 ainda estava dentro
+  - linha 17: P1 entrou enquanto P3 ainda estava dentro
+  - linha 18: P2 entrou enquanto P1 ainda estava dentro
+  - linha 23: P1 entrou enquanto P2 ainda estava dentro
+  - linha 24: P3 entrou enquanto P1 ainda estava dentro
+  - linha 29: P3 entrou enquanto P1 ainda estava dentro
+  - sobreposição de horário: P2 (00:36:32.548-00:36:32.749) e P3 (00:36:32.692-00:36:32.893)
+  - sobreposição de horário: P3 (00:36:32.692-00:36:32.893) e P1 (00:36:32.728-00:36:32.929)
+  - sobreposição de horário: P1 (00:36:32.728-00:36:32.929) e P2 (00:36:32.869-00:36:33.070)
+  ... e mais 11
+
+(Esperado: FALHA. Sem exclusão mútua há condição de corrida.)
