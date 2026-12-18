@@ -1,0 +1,4 @@
+# O sistema usa apenas a biblioteca padrão do Python (nada para instalar).
+# Os pacotes abaixo servem só para rodar os testes e gerar os gráficos.
+pytest>=7
+matplotlib>=3.7
